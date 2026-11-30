@@ -2,7 +2,7 @@
 
 custom RFQ feature for supplier
 
-[How to create Supplier and share the login details with them for them to quote.](https://docs.erpnext.com/docs/v13/user/manual/en/buying/request-for-quotation#42-supplier-quotation-from-supplier)
+[How suppliers respond to a request for quotation](https://docs.frappe.io/erpnext/request-for-quotation#submit-and-receive-responses) · [Troubleshoot supplier portal access](https://docs.frappe.io/erpnext/request-for-quotation#the-supplier-cannot-open-the-portal-link)
 
 
 #### License
